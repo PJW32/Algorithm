@@ -1,4 +1,4 @@
-N = input()
+N = int(input())
 
 if (N-1)%4 == 0 or (N-3)%4 == 0:
     print('SK')
